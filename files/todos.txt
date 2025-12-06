@@ -1,0 +1,5 @@
+make soup
+Master Python!
+Do the laundry
+Buy pizza)
+Buy another pizza
